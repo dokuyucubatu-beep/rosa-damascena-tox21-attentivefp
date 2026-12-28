@@ -1,0 +1,7 @@
+ step                                                                                        description  mean_auc  sd_n1  sd_population  min_auc  max_auc  valid_auc  best_epoch_median
+    0              submitted (old pipeline; submitted configuration; 30 fixed epochs; no validation use)    0.8352 0.0125         0.0116   0.8230   0.8559        NaN                NaN
+    1 submitted configuration, revised pipeline (standardisation, merging, early stopping), random split    0.8498 0.0058         0.0054   0.8416   0.8579     0.8534               22.0
+    2                                             selected configuration, revised pipeline, random split    0.8541 0.0071         0.0066   0.8452   0.8626     0.8578               38.0
+
+total +0.0189 = pipeline +0.0146 (77 %; Welch t=2.80, p=0.022, unpaired, different test sets) + configuration +0.0043 (23 %; paired SD 0.0032, selected better in 6/7, sign p=0.125, paired t p=0.012)
+per-seed selected - legacy: [0.0036, 0.0054, 0.0026, 0.0101, 0.0048, 0.0042, -0.0005]

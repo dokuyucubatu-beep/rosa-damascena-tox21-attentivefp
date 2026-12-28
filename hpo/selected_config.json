@@ -1,0 +1,67 @@
+{
+ "selected_cfg_id": 23,
+ "selected": {
+  "num_layers": 3,
+  "num_timesteps": 3,
+  "graph_feat_size": 200,
+  "dropout": 0.5,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "batch_size": 64,
+  "balanced": false,
+  "max_epochs_final": 100,
+  "patience_final": 15
+ },
+ "legacy_val_auc": 0.8280062472426232,
+ "selected_val_auc": 0.838592277600569,
+ "n_candidates_done": 31,
+ "space": {
+  "num_layers": [
+   2,
+   3,
+   4
+  ],
+  "num_timesteps": [
+   1,
+   2,
+   3
+  ],
+  "graph_feat_size": [
+   100,
+   200,
+   300
+  ],
+  "dropout": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "lr": [
+   0.0003,
+   0.001,
+   0.003
+  ],
+  "weight_decay": [
+   0.0,
+   1e-05,
+   0.0001
+  ],
+  "batch_size": [
+   64,
+   128,
+   256
+  ],
+  "balanced": [
+   true,
+   false
+  ]
+ },
+ "hpo_splits": [
+  1000,
+  1001
+ ],
+ "max_epochs": 60,
+ "patience": 8
+}

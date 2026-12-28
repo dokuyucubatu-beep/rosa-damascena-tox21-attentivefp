@@ -1,0 +1,3 @@
+legacycfg_scaffold s2026: valid 0.8309  TEST 0.8225  PR 0.3622  (ep 26/41, 209.2s)
+legacycfg_scaffold s2029: valid 0.8640  TEST 0.7830  PR 0.3621  (ep 18/33, 164.1s)
+legacycfg_scaffold s2032: valid 0.8477  TEST 0.8533  PR 0.4693  (ep 23/38, 176.3s)

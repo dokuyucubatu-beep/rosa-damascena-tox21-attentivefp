@@ -1,0 +1,71 @@
+AD scaffold 2026 inside(sim/emb/cons/lev) = 0.90/0.95/0.87/0.95
+AD scaffold 2027 inside(sim/emb/cons/lev) = 0.89/0.92/0.83/0.94
+AD scaffold 2028 inside(sim/emb/cons/lev) = 0.94/0.93/0.88/0.94
+AD scaffold 2029 inside(sim/emb/cons/lev) = 0.94/0.92/0.87/0.94
+AD scaffold 2030 inside(sim/emb/cons/lev) = 0.88/0.93/0.82/0.96
+AD scaffold 2031 inside(sim/emb/cons/lev) = 0.88/0.94/0.84/0.94
+AD scaffold 2032 inside(sim/emb/cons/lev) = 0.89/0.90/0.82/0.95
+AD random 2026 inside(sim/emb/cons/lev) = 0.94/0.95/0.90/0.95
+AD random 2027 inside(sim/emb/cons/lev) = 0.96/0.96/0.93/0.97
+AD random 2028 inside(sim/emb/cons/lev) = 0.95/0.96/0.91/0.95
+AD random 2029 inside(sim/emb/cons/lev) = 0.95/0.94/0.90/0.96
+AD random 2030 inside(sim/emb/cons/lev) = 0.96/0.96/0.93/0.97
+AD random 2031 inside(sim/emb/cons/lev) = 0.95/0.96/0.91/0.95
+AD random 2032 inside(sim/emb/cons/lev) = 0.94/0.96/0.91/0.95
+AD cluster 2026 inside(sim/emb/cons/lev) = 0.94/0.93/0.88/0.95
+AD cluster 2027 inside(sim/emb/cons/lev) = 0.95/0.90/0.87/0.95
+AD cluster 2028 inside(sim/emb/cons/lev) = 0.96/0.95/0.92/0.97
+AD cluster 2029 inside(sim/emb/cons/lev) = 0.95/0.96/0.91/0.96
+AD cluster 2030 inside(sim/emb/cons/lev) = 0.94/0.93/0.89/0.96
+AD cluster 2031 inside(sim/emb/cons/lev) = 0.94/0.95/0.89/0.95
+AD cluster 2032 inside(sim/emb/cons/lev) = 0.94/0.93/0.89/0.94
+      design       compound  n_runs  knn_sim_median  sim_threshold_median  in_sim_runs  knn_dist_median  dist_threshold_median  in_emb_runs  h_over_hstar_median  in_lev_runs  consensus_in_runs  training_compound_runs
+3    cluster    Heneicosane       7           0.768                 0.288            7            4.441                  6.224            6                1.055            0                  6                       0
+6    cluster     Nonadecane       7           0.838                 0.288            7            3.316                  6.224            6                0.838            7                  6                       0
+1    cluster    Citronellol       7           0.570                 0.288            7            1.384                  6.224            7                0.139            7                  7                       6
+2    cluster       Geraniol       7           0.615                 0.288            7            2.203                  6.224            7                0.123            7                  7                       7
+7    cluster    Quinic_acid       7           0.288                 0.288            3            3.921                  6.224            7                0.429            7                  3                       0
+4    cluster  Isoquercitrin       7           0.536                 0.288            7            8.038                  6.224            0                1.207            0                  0                       0
+0    cluster     Astragalin       7           0.510                 0.288            7            7.248                  6.224            1                0.878            7                  1                       0
+5    cluster   Nicotoflorin       7           0.648                 0.288            7            6.482                  6.224            4                1.466            0                  4                       0
+11    random    Heneicosane       7           0.763                 0.287            7            2.769                  6.589            5                1.063            0                  5                       0
+14    random     Nonadecane       7           0.828                 0.287            7            2.339                  6.589            7                0.845            7                  7                       0
+9     random    Citronellol       7           0.563                 0.287            7            1.943                  6.589            7                0.140            7                  7                       4
+10    random       Geraniol       7           0.615                 0.287            7            2.662                  6.589            7                0.124            7                  7                       6
+15    random    Quinic_acid       7           0.301                 0.287            7            4.361                  6.589            7                0.423            7                  7                       0
+12    random  Isoquercitrin       7           0.536                 0.287            7            7.908                  6.589            1                1.225            0                  1                       0
+8     random     Astragalin       7           0.521                 0.287            7            7.508                  6.589            2                0.889            7                  2                       0
+13    random   Nicotoflorin       7           0.631                 0.287            7            6.158                  6.589            4                1.463            0                  4                       0
+19  scaffold    Heneicosane       7           0.751                 0.292            7            4.152                  5.704            7                1.106            0                  7                       0
+22  scaffold     Nonadecane       7           0.827                 0.292            7            3.223                  5.704            7                0.878            7                  7                       0
+17  scaffold    Citronellol       7           0.561                 0.292            7            1.357                  5.704            7                0.141            7                  7                       5
+18  scaffold       Geraniol       7           0.607                 0.292            7            1.830                  5.704            7                0.124            7                  7                       6
+23  scaffold    Quinic_acid       7           0.314                 0.292            4            3.688                  5.704            7                0.441            7                  4                       0
+20  scaffold  Isoquercitrin       7           0.531                 0.292            7            7.946                  5.704            0                1.285            0                  0                       0
+16  scaffold     Astragalin       7           0.515                 0.292            7            6.575                  5.704            1                0.936            6                  1                       0
+21  scaffold   Nicotoflorin       7           0.547                 0.292            7            4.581                  5.704            5                1.564            0                  5                       0
+      design         ad   region  n_test_mean  tasks_ok_mean  auc_mean  auc_sd  runs_with_value
+0    cluster     AD-emb   inside      694.286         11.857     0.852   0.022                7
+1    cluster     AD-emb  outside       46.714          3.714     0.738   0.058                6
+2    cluster     AD-lev   inside      707.286         12.000     0.856   0.020                7
+3    cluster     AD-lev  outside       33.714          1.286     0.714   0.116                5
+4    cluster     AD-sim   inside      701.143         12.000     0.855   0.022                7
+5    cluster     AD-sim  outside       39.857          0.714     0.754   0.121                4
+6    cluster  consensus   inside      660.714         11.857     0.856   0.024                7
+7    cluster  consensus  outside       80.286          6.429     0.786   0.042                7
+8     random     AD-emb   inside      707.571         12.000     0.859   0.007                7
+9     random     AD-emb  outside       33.429          3.000     0.822   0.073                7
+10    random     AD-lev   inside      709.857         12.000     0.858   0.007                7
+11    random     AD-lev  outside       31.143          1.286     0.786   0.080                4
+12    random     AD-sim   inside      703.857         12.000     0.861   0.007                7
+13    random     AD-sim  outside       37.143          0.571     0.710   0.032                3
+14    random  consensus   inside      676.000         12.000     0.865   0.008                7
+15    random  consensus  outside       65.000          5.286     0.792   0.068                7
+16  scaffold     AD-emb   inside      687.429         12.000     0.851   0.018                7
+17  scaffold     AD-emb  outside       53.571          5.714     0.722   0.124                7
+18  scaffold     AD-lev   inside      701.429         12.000     0.855   0.016                7
+19  scaffold     AD-lev  outside       39.571          2.571     0.659   0.087                6
+20  scaffold     AD-sim   inside      669.571         12.000     0.851   0.018                7
+21  scaffold     AD-sim  outside       71.429          3.000     0.726   0.094                7
+22  scaffold  consensus   inside      627.571         12.000     0.855   0.016                7
+23  scaffold  consensus  outside      113.429          8.429     0.773   0.056                7

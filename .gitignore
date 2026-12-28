@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+runs/*/emb_all.npy
+data/graphs.pkl
+data/morgan_counts_r2_2048.npy
+data/sim_count_morgan2.npy
+.ipynb_checkpoints/
+*.log.tmp

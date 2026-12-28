@@ -1,0 +1,15 @@
+index,smiles_std,glycoside,NR-AR,NR-AR-LBD,NR-AhR,NR-Aromatase,NR-ER,NR-ER-LBD,NR-PPAR-gamma,SR-ARE,SR-ATAD5,SR-HSE,SR-MMP,SR-p53
+195,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,False,0.0,0.0,1.0,1.0,1.0,1.0,,0.0,0.0,0.0,1.0,0.0
+229,O=c1cc(-c2ccccc2)oc2cc(O)cc(O)c12,False,0.0,0.0,1.0,,1.0,1.0,1.0,1.0,0.0,,1.0,
+230,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,False,0.0,0.0,1.0,,1.0,1.0,,1.0,1.0,0.0,1.0,1.0
+993,O=c1c(O)c(-c2ccc(O)cc2O)oc2cc(O)cc(O)c12,False,0.0,0.0,,0.0,,0.0,0.0,0.0,0.0,0.0,,0.0
+1039,O=c1cc(-c2ccccc2)oc2ccccc12,False,0.0,0.0,1.0,,1.0,,0.0,1.0,1.0,0.0,,0.0
+1740,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,False,0.0,0.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,1.0
+2163,COc1ccc2c(=O)c(C)c(-c3ccccc3)oc2c1CN(C)C,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,,0.0,0.0
+2841,CN1CC[C@H](c2c(O)cc(O)c3c(=O)cc(-c4ccccc4Cl)oc23)[C@H](O)C1,False,0.0,,0.0,,,0.0,,,0.0,0.0,,0.0
+3105,Cc1c(-c2ccccc2)oc2c(C(=O)OCCN3CCCCC3)cccc2c1=O,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+3168,C[C@@H]1O[C@@H](OC[C@H]2O[C@@H](Oc3c(-c4ccc(O)c(O)c4)oc4cc(O)cc(O)c4c3=O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,True,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+4240,COc1ccc(-c2cc(=O)c3c(O)cc(O[C@@H]4O[C@H](CO[C@@H]5O[C@@H](C)[C@H](O)[C@@H](O)[C@H]5O)[C@@H](O)[C@H](O)[C@H]4O)cc3o2)cc1O,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0
+4360,O=c1cc(-c2ccccc2)oc2ccc3ccccc3c12,False,,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,,0.0
+5816,CCOC(=O)COc1ccc2c(=O)cc(-c3ccccc3)oc2c1,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,0.0
+6618,C[C@@H]1O[C@@H](OC[C@H]2O[C@@H](Oc3c(-c4ccc(OCCO)c(OCCO)c4)oc4cc(OCCO)cc(O)c4c3=O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,0.0,0.0

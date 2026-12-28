@@ -1,0 +1,9 @@
+name,smiles_input,smiles_std,key,in_tox21_after_std
+Heneicosane,CCCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCCCC,False
+Nonadecane,CCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCCCCC,False
+Citronellol,CC(C)=CCCC(C)CCO,CC(C)=CCCC(C)CCO,CC(C)=CCCC(C)CCO,True
+Geraniol,CC(C)=CCC/C(C)=C/CO,CC(C)=CCC/C(C)=C/CO,CC(C)=CCCC(C)=CCO,True
+Quinic_acid,C1[C@H](C([C@@H](CC1(C(=O)[O-])O)O)O)O,O=C(O)C1(O)C[C@@H](O)C(O)[C@H](O)C1,O=C(O)C1(O)CC(O)C(O)C(O)C1,False
+Isoquercitrin,C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O)O,O=c1c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,O=c1c(OC2OC(CO)C(O)C(O)C2O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,False
+Astragalin,C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O,O=c1c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,O=c1c(OC2OC(CO)C(O)C(O)C2O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,False
+Nicotoflorin,C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=C(OC4=CC(=CC(=C4C3=O)O)O)C5=CC=C(C=C5)O)O)O)O)O)O)O,C[C@@H]1O[C@@H](OC[C@H]2O[C@@H](Oc3c(-c4ccc(O)cc4)oc4cc(O)cc(O)c4c3=O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@H](O)[C@H]1O,CC1OC(OCC2OC(Oc3c(-c4ccc(O)cc4)oc4cc(O)cc(O)c4c3=O)C(O)C(O)C2O)C(O)C(O)C1O,False

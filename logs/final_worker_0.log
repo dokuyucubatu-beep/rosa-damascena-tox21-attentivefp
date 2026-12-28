@@ -1,0 +1,7 @@
+scaffold s2026: valid 0.8324  TEST 0.8353  PR 0.4004  (ep 46/61, 598.1s)
+scaffold s2029: valid 0.8725  TEST 0.8127  PR 0.3964  (ep 40/55, 551.7s)
+scaffold s2032: valid 0.8406  TEST 0.8657  PR 0.4914  (ep 25/40, 430.9s)
+random s2028: valid 0.8545  TEST 0.8589  PR 0.4944  (ep 31/46, 444.5s)
+random s2031: valid 0.8532  TEST 0.8508  PR 0.4916  (ep 52/67, 728.7s)
+cluster s2027: valid 0.8562  TEST 0.8407  PR 0.4111  (ep 35/50, 546.7s)
+cluster s2030: valid 0.8740  TEST 0.8612  PR 0.4808  (ep 46/61, 634.0s)

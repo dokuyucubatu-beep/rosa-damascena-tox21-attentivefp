@@ -1,0 +1,18 @@
+﻿{
+ "python": "3.10.20",
+ "os": "Windows-10-10.0.26300-SP0",
+ "torch": "2.3.0+cu121",
+ "cuda_runtime": "12.1",
+ "gpu": "NVIDIA GeForce GTX 1650",
+ "numpy": "1.26.4",
+ "pandas": "2.3.3",
+ "scikit_learn": "1.7.2",
+ "scipy": "1.15.3",
+ "dgl": "2.2.1",
+ "dgllife": "0.3.2",
+ "deepchem": "2.8.0",
+ "rdkit": "2026.03.5",
+ "nvidia_driver": "610.91",
+ "conda_env": "tox21_gnn",
+ "note": "AttentiveFP: dgllife 0.3.2 AttentiveFPPredictor ile ayni islemler; PyTorch (GPU) yeniden uygulamasi, scripts/00_verify_port.py ile dogrulandi"
+}

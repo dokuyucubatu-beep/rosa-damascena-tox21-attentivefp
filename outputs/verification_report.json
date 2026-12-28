@@ -1,0 +1,136 @@
+{
+ "n_checks": 17,
+ "n_passed": 17,
+ "checks": {
+  "data_counts": {
+   "passed": true,
+   "detail": "graphs=7396, labels=73538, missing=0.1714"
+  },
+  "splits_disjoint": {
+   "passed": true,
+   "detail": "train/valid/test pairwise disjoint in all 21 splits"
+  },
+  "splits_cover_all_compounds": {
+   "passed": true,
+   "detail": "each split covers all 7396 compounds exactly once"
+  },
+  "scaffold_design_no_shared_ring_scaffold": {
+   "passed": true,
+   "detail": "no non-acyclic Murcko scaffold shared between train/valid/test (7 seeds)"
+  },
+  "cluster_design_no_shared_cluster": {
+   "passed": true,
+   "detail": "no Butina cluster shared between train/valid/test (7 seeds)"
+  },
+  "runs_present": {
+   "passed": true,
+   "detail": "29/29 run folders with metrics.json"
+  },
+  "split_sizes_match_metrics": {
+   "passed": true,
+   "detail": "n_train/n_valid/n_test and test label counts match"
+  },
+  "metrics_recomputed_from_prob_all": {
+   "passed": true,
+   "detail": "max |recomputed - stored| over AUC/PR-AUC, valid+test, all runs = 0.00e+00"
+  },
+  "early_stopping_rule_and_best_epoch_restore": {
+   "passed": true,
+   "detail": "best_epoch, epochs_run, patience=15/max=100 and restored valid AUC consistent with history"
+  },
+  "aggregation_matches_summary_csv": {
+   "passed": true,
+   "detail": "max difference = 8.76e-17"
+  },
+  "ad_thresholds_recomputed": {
+   "passed": true,
+   "detail": "max difference in t_sim / relative t_emb / h* over 21 runs = 6.92e-07"
+  },
+  "ad_test_fractions_recomputed": {
+   "passed": true,
+   "detail": "max difference in fraction of test compounds inside AD = 0.0000 (<= 2 compounds of ~741)"
+  },
+  "study_training_membership_flags": {
+   "passed": true,
+   "detail": "training_compound flag equals split membership for all study compounds, 21 runs"
+  },
+  "study_prediction_table_recomputed": {
+   "passed": true,
+   "detail": "max |recomputed - table| (mean, SD over 7 runs) = 9.97e-17"
+  },
+  "rerun_bit_identical": {
+   "passed": true,
+   "detail": "scaffold seed 2026 retrained from scratch: probabilities and embeddings bit-identical"
+  },
+  "configs_used_by_runs": {
+   "passed": true,
+   "detail": "final runs use selected_config.json; sensitivity runs use legacy_config.json"
+  },
+  "hpo_complete_and_selection_reproduced": {
+   "passed": true,
+   "detail": "31 configurations x 2 splits; argmax of mean validation AUC among searched configs = cfg 23; legacy mean 0.8280"
+  }
+ },
+ "info": {
+  "random_design_shared_scaffolds_test_in_train_mean": 163.28571428571428,
+  "cluster_design_shared_scaffolds_test_in_train_mean": 111.0,
+  "scaffold_per_seed_test_auc": {
+   "2026": 0.8353,
+   "2027": 0.8541,
+   "2028": 0.861,
+   "2029": 0.8127,
+   "2030": 0.8418,
+   "2031": 0.8483,
+   "2032": 0.8657
+  },
+  "random_per_seed_test_auc": {
+   "2026": 0.8452,
+   "2027": 0.8524,
+   "2028": 0.8589,
+   "2029": 0.862,
+   "2030": 0.8626,
+   "2031": 0.8508,
+   "2032": 0.8469
+  },
+  "cluster_per_seed_test_auc": {
+   "2026": 0.8696,
+   "2027": 0.8407,
+   "2028": 0.8601,
+   "2029": 0.8562,
+   "2030": 0.8612,
+   "2031": 0.8117,
+   "2032": 0.842
+  },
+  "test_nn_ge_0.9_and_ge_0.999_mean_by_design": {
+   "scaffold": [
+    0.016,
+    0.0
+   ],
+   "random": [
+    0.0241,
+    0.0004
+   ],
+   "cluster": [
+    0.0071,
+    0.0
+   ]
+  },
+  "hpo_top5": {
+   "23": 0.8386,
+   "9": 0.8354,
+   "15": 0.8344,
+   "1": 0.8341,
+   "21": 0.8339
+  },
+  "hpo_legacy": 0.828,
+  "hpo_valid_overlap_with_final_scaffold_test": {
+   "2026": 0.235,
+   "2027": 0.19,
+   "2028": 0.247,
+   "2029": 0.246,
+   "2030": 0.22,
+   "2031": 0.313,
+   "2032": 0.228
+  }
+ }
+}

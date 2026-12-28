@@ -1,0 +1,36 @@
+{
+ "raw_file": "tox21_raw_moleculenet.csv.gz",
+ "raw_sha256": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360",
+ "n_raw": 7831,
+ "n_excluded_standardization": 88,
+ "excluded_by_reason": {
+  "no_carbon(inorganic)": 49,
+  "single_heavy_atom": 30,
+  "unparsable": 8,
+  "standardization_failed": 1
+ },
+ "n_changed_by_standardization": 616,
+ "n_after_standardization": 7743,
+ "n_unique_graphs": 7396,
+ "n_duplicates_merged": 347,
+ "n_label_conflicts_set_missing": 141,
+ "label_conflicts_by_task": {
+  "NR-AR": 11,
+  "NR-ER": 41,
+  "NR-ER-LBD": 11,
+  "NR-AhR": 12,
+  "SR-ARE": 19,
+  "SR-HSE": 13,
+  "SR-MMP": 11,
+  "NR-Aromatase": 5,
+  "SR-ATAD5": 5,
+  "NR-AR-LBD": 5,
+  "SR-p53": 5,
+  "NR-PPAR-gamma": 3
+ },
+ "n_featurization_failed": 0,
+ "n_final": 7396,
+ "n_compounds_with_any_label": 7396,
+ "n_labels_total": 73538,
+ "label_matrix_missing_fraction": 0.1714
+}

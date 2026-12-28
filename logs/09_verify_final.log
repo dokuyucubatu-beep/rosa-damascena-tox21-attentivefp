@@ -1,0 +1,19 @@
+PASS  data_counts  | graphs=7396, labels=73538, missing=0.1714
+PASS  splits_disjoint  | train/valid/test pairwise disjoint in all 21 splits
+PASS  splits_cover_all_compounds  | each split covers all 7396 compounds exactly once
+PASS  scaffold_design_no_shared_ring_scaffold  | no non-acyclic Murcko scaffold shared between train/valid/test (7 seeds)
+PASS  cluster_design_no_shared_cluster  | no Butina cluster shared between train/valid/test (7 seeds)
+PASS  runs_present  | 29/29 run folders with metrics.json
+PASS  split_sizes_match_metrics  | n_train/n_valid/n_test and test label counts match
+PASS  metrics_recomputed_from_prob_all  | max |recomputed - stored| over AUC/PR-AUC, valid+test, all runs = 0.00e+00
+PASS  early_stopping_rule_and_best_epoch_restore  | best_epoch, epochs_run, patience=15/max=100 and restored valid AUC consistent with history
+PASS  aggregation_matches_summary_csv  | max difference = 8.76e-17
+PASS  ad_thresholds_recomputed  | max difference in t_sim / relative t_emb / h* over 21 runs = 6.92e-07
+PASS  ad_test_fractions_recomputed  | max difference in fraction of test compounds inside AD = 0.0000 (<= 2 compounds of ~741)
+PASS  study_training_membership_flags  | training_compound flag equals split membership for all study compounds, 21 runs
+PASS  study_prediction_table_recomputed  | max |recomputed - table| (mean, SD over 7 runs) = 9.97e-17
+PASS  rerun_bit_identical  | scaffold seed 2026 retrained from scratch: probabilities and embeddings bit-identical
+PASS  configs_used_by_runs  | final runs use selected_config.json; sensitivity runs use legacy_config.json
+PASS  hpo_complete_and_selection_reproduced  | 31 configurations x 2 splits; argmax of mean validation AUC among searched configs = cfg 23; legacy mean 0.8280
+
+17/17 checks passed -> outputs/verification_report.json

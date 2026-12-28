@@ -1,0 +1,4 @@
+step,description,mean_auc,sd_n1,sd_population,min_auc,max_auc,valid_auc,best_epoch_median
+0,submitted (old pipeline; submitted configuration; 30 fixed epochs; no validation use),0.8352079305177121,0.012516987083687234,0.011588478230671053,0.8229853516055412,0.8558610886449238,,
+1,"submitted configuration, revised pipeline (standardisation, merging, early stopping), random split",0.8498197576440292,0.0058086587574481775,0.005377773030365377,0.8416073407516645,0.8578855388518277,0.8534007403522282,22.0
+2,"selected configuration, revised pipeline, random split",0.8541115460598778,0.007112576202479188,0.006584966009419157,0.8451858622283606,0.8626423949228018,0.857784011368271,38.0

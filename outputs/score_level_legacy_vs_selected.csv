@@ -1,0 +1,3 @@
+configuration,run_tag,mean_score_on_test_labels,observed_active_rate_test,study_mean_score_96_pairs,study_max_score_five_nonflavonoids
+submitted configuration (class weights on),legacycfg_scaffold,0.30556029081344604,0.08196272701025009,0.21928532421588898,0.4307166635990143
+selected configuration (class weights off),scaffold,0.07971106469631195,0.08196272701025009,0.0399823896586895,0.05750196427106857

@@ -1,0 +1,15 @@
+{
+ "selected": {
+  "num_layers": 3,
+  "num_timesteps": 2,
+  "graph_feat_size": 200,
+  "dropout": 0.2,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 128,
+  "balanced": true,
+  "max_epochs_final": 100,
+  "patience_final": 15
+ },
+ "note": "gonderilen yapilandirma; erken durdurma ve yeni veri hazirligi ile"
+}

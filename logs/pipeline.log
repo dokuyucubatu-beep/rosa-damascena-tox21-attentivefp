@@ -1,0 +1,63 @@
+[17:19:25] HPO bekleniyor (hedef 62 is)
+[18:16:36] HPO tamam (62/62)
+   cfg_id   val_auc  val_auc_min  n  best_epoch    sec  num_layers  num_timesteps  graph_feat_size  dropout      lr  weight_decay  batch_size  balanced
+0      23  0.838592     0.828580  2        27.5  523.2           3              3              200      0.5  0.0010       0.00001          64     False
+1       9  0.835387     0.830145  2        34.5  464.4           2              1              200      0.5  0.0003       0.00001          64      True
+2      15  0.834368     0.830486  2        37.5  394.9           4              2              100      0.5  0.0030       0.00001         128     False
+3       1  0.834133     0.826040  2        13.5  192.6           3              2              200      0.1  0.0030       0.00010         128      True
+4      21  0.833898     0.828107  2        46.0  528.9           2              1              200      0.3  0.0010       0.00010          64     False
+5      29  0.831651     0.830777  2        22.0  471.8           4              2              200      0.3  0.0030       0.00000          64     False
+6      19  0.829938     0.825556  2        17.0  435.8           4              2              200      0.1  0.0010       0.00000          64     False
+7      10  0.829298     0.828808  2        22.5  258.9           3              2              300      0.1  0.0010       0.00000         256      True
+8      28  0.828891     0.827077  2        14.5  355.3           4              1              300      0.0  0.0003       0.00000          64      True
+9       0  0.828006     0.825912  2        15.0  199.6           3              2              200      0.2  0.0010       0.00000         128      True
+legacy:     val_auc
+9  0.828006
+SELECTED: {'num_layers': 3, 'num_timesteps': 3, 'graph_feat_size': 200, 'dropout': 0.5, 'lr': 0.001, 'weight_decay': 1e-05, 'batch_size': 64, 'balanced': False, 'max_epochs_final': 100, 'patience_final': 15}
+[18:16:50] Nihai egitim: 3 tasarim x 7 tohum
+[19:22:57] nihai kosular: 21/21
+[19:22:57] Duyarlilik: eski yapilandirma (scaffold, 7 tohum)
+[19:32:27] Tekrarlanabilirlik: ayni tohumla ikinci egitim (scaffold 2026)
+rerun_scaffold s2026: valid 0.8324  TEST 0.8353  PR 0.4004  (ep 46/61, 625.0s)
+[19:43:14] Toplulastirma
+Kalibrasyon (gorev ortalamasi): ortalama tahmin vs. gercek aktif orani
+           prevalence  mean_pred
+design                         
+cluster        0.076      0.071
+random         0.080      0.076
+scaffold       0.084      0.082
+     design  n_runs      seeds  test_auc_mean  test_auc_sd  test_auc_min  test_auc_max  test_prauc_mean  test_prauc_sd  valid_auc_mean  valid_auc_sd  best_epoch_median  epochs_run_median
+0  scaffold       7  2026-2032         0.8456       0.0179        0.8127        0.8657           0.4414         0.0520          0.8487        0.0194               31.0               46.0
+1    random       7  2026-2032         0.8541       0.0071        0.8452        0.8626           0.4846         0.0173          0.8578        0.0100               38.0               53.0
+2   cluster       7  2026-2032         0.8488       0.0194        0.8117        0.8696           0.4635         0.0458          0.8529        0.0233               38.0               53.0
+     design      bin  n_test_mean  tasks_ok_mean  auc_mean  auc_sd  n_runs_with_value
+0   cluster  0.0-0.4      114.571          6.286     0.789   0.049                  7
+1   cluster  0.4-0.6      477.571         11.857     0.848   0.020                  7
+2   cluster  0.6-1.0      148.857          9.429     0.882   0.021                  7
+3    random  0.0-0.4       90.714          5.429     0.773   0.063                  7
+4    random  0.4-0.6      295.714         11.714     0.829   0.022                  7
+5    random  0.6-1.0      354.571         11.857     0.893   0.014                  7
+6  scaffold  0.0-0.4      155.000          9.571     0.788   0.037                  7
+7  scaffold  0.4-0.6      382.857         11.857     0.840   0.027                  7
+8  scaffold  0.6-1.0      203.143         11.143     0.872   0.011                  7
+[19:43:40] AD
+21  scaffold     AD-sim  outside       71.429          3.000     0.726   0.094                7
+22  scaffold  consensus   inside      627.571         12.000     0.855   0.016                7
+23  scaffold  consensus  outside      113.429          8.429     0.773   0.056                7
+[19:44:49] Tahmin tablolari ve sekiller
+| Heneicosane | 0.01±0.01 | 0.00±0.00 | 0.00±0.01 | 0.01±0.01 | 0.07±0.02 | 0.01±0.00 | 0.00±0.01 | 0.02±0.01 | 0.00±0.00 | 0.02±0.01 | 0.02±0.02 | 0.00±0.00 | 5/7 | no |
+| Nonadecane | 0.01±0.01 | 0.00±0.00 | 0.00±0.01 | 0.01±0.00 | 0.08±0.04 | 0.01±0.00 | 0.00±0.00 | 0.02±0.01 | 0.00±0.00 | 0.0
+[19:45:09] Duyarlilik tablolari
+   seed  selected_test_auc  legacy_test_auc  selected_valid_auc  legacy_valid_auc  selected_test_prauc  legacy_test_prauc  selected_epochs  legacy_epochs  diff_test_auc  diff_valid_auc
+0  2026             0.8353           0.8225              0.8324            0.8309               0.4004             0.3622               46             26         0.0129          0.0014
+1  2027             0.8541           0.8532              0.8300            0.8190               0.4940             0.4639               29             20         0.0009          0.0109
+2  2028             0.8610           0.8593              0.8536            0.8398               0.5004             0.4616               31             13         0.0017          0.0138
+3  2029             0.8127           0.7830              0.8725            0.8640               0.3964             0.3621               40             18         0.0297          0.0085
+4  2030             0.8418           0.8321              0.8349            0.8388               0.4249             0.3776               23             11         0.0098         -0.0039
+5  2031             0.8483           0.8472              0.8767            0.8672               0.3823             0.3748               32             16         0.0012          0.0096
+6  2032             0.8657           0.8533              0.8406            0.8477               0.4914             0.4693               25             23         0.0125         -0.0072
+
+selected test AUC 0.8456 ± 0.0179 | legacy 0.8358 ± 0.0267 | paired diff +0.0098 ± 0.0103 (n=7); valid diff +0.0047
+   seed  test_auc_first  test_auc_rerun  diff  best_epoch_first  best_epoch_rerun  max_task_diff
+0  2026         0.83534         0.83534   0.0                46                46            0.0
+[19:45:18] TUM ADIMLAR TAMAM

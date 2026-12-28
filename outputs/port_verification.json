@@ -1,0 +1,20 @@
+{
+ "{'num_layers': 3, 'num_timesteps': 2, 'graph_feat_size': 200}": {
+  "max_abs_logit_diff": 3.3306690738754696e-16,
+  "max_abs_embedding_diff": 6.661338147750939e-16,
+  "max_rel_grad_diff": 1.13963878041414e-16,
+  "logit_scale": 1.1856215788351612
+ },
+ "{'num_layers': 2, 'num_timesteps': 3, 'graph_feat_size': 100}": {
+  "max_abs_logit_diff": 1.249000902703301e-16,
+  "max_abs_embedding_diff": 3.3306690738754696e-16,
+  "max_rel_grad_diff": 8.429268976218195e-17,
+  "logit_scale": 0.9478995082603144
+ },
+ "{'num_layers': 4, 'num_timesteps': 1, 'graph_feat_size': 64}": {
+  "max_abs_logit_diff": 4.440892098500626e-16,
+  "max_abs_embedding_diff": 8.881784197001252e-16,
+  "max_rel_grad_diff": 2.1585775051211031e-16,
+  "logit_scale": 3.7967403207729684
+ }
+}
