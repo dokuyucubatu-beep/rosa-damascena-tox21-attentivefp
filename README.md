@@ -1,4 +1,4 @@
-# AttentiveFP model of the Tox21 endpoints
+﻿# AttentiveFP model of the Tox21 endpoints
 
 Code, partitions, hyper-parameter search results, stored predictions and tables for the AttentiveFP / Tox21 analysis of a *Rosa damascena* phytochemical study.
 The model is a graph attention network (AttentiveFP) trained on the 12 Tox21 assays of MoleculeNet. Three partitioning designs (scaffold-balanced, random, similarity-cluster) were run with seven seeds each (2026-2032); hyper-parameters were chosen among 31 configurations on two separate search splits (seeds 1000 and 1001).
@@ -19,7 +19,7 @@ The model is a graph attention network (AttentiveFP) trained on the 12 Tox21 ass
 ## What is NOT in this repository (archived separately)
 
 Large regenerable or binary files are kept out of Git: trained weights (`runs/*/model.pt`), graph embeddings (`runs/*/emb_all.npy`), the compound graphs (`data/graphs.pkl`), the fingerprint matrix and the pairwise similarity matrix (`data/morgan_counts_r2_2048.npy`, `data/sim_count_morgan2.npy`, about 0.24 GB).
-They are in the archive deposited with this repository [archive DOI to be added]. Steps `01` and `02` regenerate the graphs, fingerprints and similarity matrix from `data/tox21_raw_moleculenet.csv.gz`.
+They are in the archive deposited with this repository https://doi.org/10.5281/zenodo.25730347. Steps `01` and `02` regenerate the graphs, fingerprints and similarity matrix from `data/tox21_raw_moleculenet.csv.gz`.
 Steps `06` (applicability domain) and `09` (independent verification) read `emb_all.npy` and the similarity matrix; to run them without retraining, copy the archived files into `runs/` and `data/`.
 
 Not included: fingerprint baselines (random forest, logistic regression, MLP), whose runs were not completed. The conformal-prediction outputs (`outputs/conformal_*`, `figures/fig_conformal_coverage.*`) are included although they are not used in the manuscript.
@@ -60,7 +60,9 @@ Input: the Tox21 data set as distributed with MoleculeNet (Wu et al., Chem. Sci.
 
 ## Citation
 
-[manuscript reference and archive DOI to be added]
+Archive (code, stored predictions, trained models and the large regenerable files): https://doi.org/10.5281/zenodo.25730347
+
+[manuscript reference to be added]
 
 ## License
 
