@@ -62,7 +62,6 @@ Input: the Tox21 data set as distributed with MoleculeNet (Wu et al., Chem. Sci.
 
 Archive (code, stored predictions, trained models and the large regenerable files): https://doi.org/10.5281/zenodo.25730347
 
-[manuscript reference to be added]
 
 ## License
 
